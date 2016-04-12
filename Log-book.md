@@ -18,6 +18,6 @@
 **Monday, April 11th**
 * Check 5 articles similar to my thesis idea and compared their proposed architectures (6-7 hrs)
 
-** Tuesday, April 12th**
+**Tuesday, April 12th**
 
 
