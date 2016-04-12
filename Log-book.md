@@ -16,7 +16,7 @@
 * Narrowed down to feature based sentiment mining. Checked some algorithms Python NLP, VADER and AMAZING (2 hrs)
 
 **Monday, April 11th**
-* Check 5 articles similar to my thesis idea and compared their proposed architectures (6-7 hrs)
+* Checked 5 articles very similar to my thesis idea and compared their proposed architectures (6-7 hrs)
 
 **Tuesday, April 12th**
 
