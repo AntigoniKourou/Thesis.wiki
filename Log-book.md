@@ -19,5 +19,23 @@
 * Checked 5 articles very similar to my thesis idea and compared their proposed architectures (6-7 hrs)
 
 **Tuesday, April 12th**
+* Proposed and drew the [new model of architecture] (https://github.com/AntigoniKourou/Thesis/blob/master/proposed%20architecture.pdf) for OFS (2-3 hrs)
+* [Edited introduction] (https://github.com/AntigoniKourou/Thesis/commit/40d415780ed42082fb8a33fe74b217605cf79d28) - not 100% done (3.5 hrs)
+
+**Wednesday, April 13th**
+
+**Thursday, April 14th**
+
+**Friday, April 15th**
+* [Improved introduction] (https://github.com/AntigoniKourou/Thesis/commit/985a4e05a6d141957d9826f32f0bab5dd25f8461), on the way to RQ (2.5 hrs)
+* Reviewed the proposed architecture (1.5 hrs)
+* Searched information about IR systems (2-3 hrs)
+
+**Saturday, April 16th**
+
+**Sunday, April 17th**
+* Worked the [ontology for accommodation features] (https://github.com/AntigoniKourou/Thesis/commit/be4a1ab4dd2a3f7de83c8665c3aee424af5e8e5e) (5.5 hrs)
+* Created a [wiki] (https://github.com/AntigoniKourou/Thesis/wiki/Ontology) about it, where to add the description and #todo (0.5 hrs)
+
 
 
