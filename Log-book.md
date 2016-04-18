@@ -37,5 +37,9 @@
 * Worked the [ontology for accommodation features] (https://github.com/AntigoniKourou/Thesis/commit/be4a1ab4dd2a3f7de83c8665c3aee424af5e8e5e) (5.5 hrs)
 * Created a [wiki] (https://github.com/AntigoniKourou/Thesis/wiki/Ontology) about it, where to add the description and #todo (0.5 hrs)
 
+**Monday, April 18th**
+* Wrote the [description] (https://github.com/AntigoniKourou/Thesis/commit/f7c97dbd36c3f7b1699740f8fac5a174ce533e48) for the ontology of accommodation (1.5 hrs)
+
+
 
 
