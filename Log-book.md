@@ -39,6 +39,7 @@
 
 **Monday, April 18th**
 * Wrote the [description] (https://github.com/AntigoniKourou/Thesis/commit/f7c97dbd36c3f7b1699740f8fac5a174ce533e48) for the ontology of accommodation (1.5 hrs)
+* Set up the Python environment and checked some tutorials. Checked NTLK and VADER as selected tools for sentiment. (4-5 hrs) 
 
 
 
