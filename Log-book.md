@@ -41,6 +41,23 @@
 * Wrote the [description] (https://github.com/AntigoniKourou/Thesis/commit/f7c97dbd36c3f7b1699740f8fac5a174ce533e48) for the ontology of accommodation (1.5 hrs)
 * Set up the Python environment and checked some tutorials. Checked NTLK and VADER as selected tools for sentiment. (4-5 hrs) 
 
+**Tuesday, April 19th**
+* Revised RQ, evaluation methods and methodology (5-6 hrs)
 
+**Wednesday, April 20th**
+
+**Thursday, April 21st**
+* Meeting @HAL24K. Discussed all the changes (1.5 hrs)
+* Checked some tutorials about connecting Python with Neo4J so the information from the database will be retrieved dynamically, set up the environment locally (4-5 hrs)
+
+**Friday, April 22nd**
+
+**Saturday, April 23rd**
+* Set up all the pre-processing environment (NLTK packages, played around with them) (2.5 hrs)
+* Tried the connection Python to Neo4J in order to get the data but unsuccessful (6-7 hrs)
+
+**Monday, April 25th**
+* Set up the connection Python to Neo4J (py2neo). The connection is all good but I lack access to the server through the REST API (Adam will check it out since the server is located in his PC - waiting) (3.5 hrs)
+* Created the list of lemmas from the wordnet synsets to match my ontology, the chosen words (5-6)
 
 
