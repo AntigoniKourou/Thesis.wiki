@@ -58,6 +58,5 @@
 
 **Monday, April 25th**
 * Set up the connection Python to Neo4J (py2neo). The connection is all good but I lack access to the server through the REST API (Adam will check it out since the server is located in his PC - waiting) (3.5 hrs)
-* Created the list of lemmas from the wordnet synsets to match my ontology, the chosen words (5-6)
-
+* Wrote the [script] (https://github.com/AntigoniKourou/Thesis/blob/master/lemmas.py) which would give a list of lemmas for every feature of the ontology (6-7 hrs) 
 
