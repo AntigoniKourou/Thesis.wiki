@@ -1,3 +1,10 @@
+**Monday, May 2nd**
+* Improved [script for finding lemmas](https://github.com/AntigoniKourou/Thesis/blob/master/lemmas.py) in ontology, removed duplicates and such (2 hrs)
+* Revised all the structure of my thesis in [latex](https://www.overleaf.com/4528500kgdvvf#/14921285/), re-wrote the outline for chapters (4 hrs)
+
+**Saturday, April 30th**
+* Revised RQ and re-modeled the [pipeline](https://github.com/AntigoniKourou/Thesis/blob/master/chapters/proposal/Pipeline.png) (6 hrs)
+
 **Friday, April 29th**
 * Learned how to and wrote the Cypher queries for retrieving the data from Neo4J (3 hrs)
 * Made the Neo4J connection to Python (0.5 hrs)
