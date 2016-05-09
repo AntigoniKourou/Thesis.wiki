@@ -1,3 +1,24 @@
+**Monday, May 9th**
+* Fixed a bug with the Neo4J connection (1-2 hrs)
+* Modified main script to write the csv, get probabilities * sentiment etc etc - [main script] (https://github.com/AntigoniKourou/Thesis/blob/6a938f108fab5dbc39af224a643f57e682777064/reviews_sentiment.py) (5-6 hrs)
+* Run the pipeline for the 1500 first listings and then for the other part (over the night)
+
+
+**Saturday, May 7th - Sunday, May 8th**
+* Tried to fix some bugs on feature identification, failed (4-5 hrs)
+* Fixed feature identification and probabilities (3-4 hrs)
+
+**Friday, May 6th**
+* Edited all the scripts to handle exceptions (lemmatization, language detector, feature_identification)
+* Created the scrip for getting features of the text reviews - [feature_identifiation](https://github.com/AntigoniKourou/Thesis/blob/master/feature_identification.py) (4 hrs)
+
+
+**Wednesday, May 4th** 
+* Got all the listing ID for Amsterdam (listings_AMS.csv) (1.5 hrs)
+* Joined the results from MongoDB to Neo4J ( 1 hr)
+* Modified the queries for getting the reviews of Amsterdam (2 hrs)
+* Run the sentiment detector (VADER) (1-2 hrs)
+
 **Monday, May 2nd**
 * Improved [script for finding lemmas](https://github.com/AntigoniKourou/Thesis/blob/master/lemmas.py) in ontology, removed duplicates and such (2 hrs)
 * Revised all the structure of my thesis in [latex](https://www.overleaf.com/4528500kgdvvf#/14921285/), re-wrote the outline for chapters (4 hrs)
