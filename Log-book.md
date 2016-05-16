@@ -1,3 +1,6 @@
+**Wednesday, May 11th**
+* Created the evaluation form of 100 random sentences (2hrs)
+
 **Monday, May 9th**
 * Fixed a bug with the Neo4J connection (1-2 hrs)
 * Modified main script to write the csv, get probabilities * sentiment etc etc - [main script] (https://github.com/AntigoniKourou/Thesis/blob/6a938f108fab5dbc39af224a643f57e682777064/reviews_sentiment.py) (5-6 hrs)
