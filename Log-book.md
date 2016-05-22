@@ -1,3 +1,13 @@
+**Sunday, May 22nd**
+* Played around with Pandas, did some analysis following first 5 chapters of cookbook (4,5 hrs)
+
+**Friday, May 20th**
+* Explained the mathematical model for the sentiment scores (3 hrs)
+* Started to write about methodology (1 hrs)
+
+**Monday, May 16th**
+* Pipeline description in Latex (4 hrs)
+
 **Wednesday, May 11th**
 * Created the evaluation form of 100 random sentences (2hrs)
 
